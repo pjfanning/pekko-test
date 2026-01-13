@@ -6,7 +6,7 @@ import org.apache.pekko.util.ByteString
 
 import java.nio.charset.StandardCharsets
 
-object Main extends App {
+object ByteStringMain extends App {
   val byteString = ByteString("abc")
   println("byteStringInputStreamMethodTypeOpt? " + NewByteStringUtil.byteStringInputStreamMethodTypeOpt)
   val inputStream = NewByteStringUtil.getInputStream(byteString)
