@@ -1,6 +1,6 @@
 ThisBuild / version := "0.1.0-SNAPSHOT"
 
-ThisBuild / scalaVersion := "2.13.16"
+ThisBuild / scalaVersion := "2.13.18"
 
 //ThisBuild / resolvers += Resolver.ApacheMavenSnapshotsRepo
 
@@ -18,7 +18,7 @@ lazy val root = (project in file("."))
     libraryDependencies ++= Seq(
       "org.apache.pekko" %% "pekko-actor" % pekkoVersion,
       "org.apache.pekko" %% "pekko-stream" % pekkoVersion,
-      "commons-io" % "commons-io" % "2.19.0",
+      "commons-io" % "commons-io" % "2.21.0",
       "org.apache.pekko" %% "pekko-remote" % pekkoVersion % Test,
       "org.apache.pekko" %% "pekko-testkit" % pekkoVersion % Test,
       "io.aeron" % "aeron-driver" % aeronVersion % Test,
