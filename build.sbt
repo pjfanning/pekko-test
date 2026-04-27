@@ -4,7 +4,7 @@ ThisBuild / scalaVersion := "2.13.18"
 
 //ThisBuild / resolvers += Resolver.ApacheMavenSnapshotsRepo
 
-val pekkoVersion = "1.1.5"
+val pekkoVersion = "1.5.0"
 // Java 8 friendly versions that we link in our releases
 val aeronVersion = "1.45.1"
 val agronaVersion = "1.22.0"
@@ -18,7 +18,7 @@ lazy val root = (project in file("."))
     libraryDependencies ++= Seq(
       "org.apache.pekko" %% "pekko-actor" % pekkoVersion,
       "org.apache.pekko" %% "pekko-stream" % pekkoVersion,
-      "commons-io" % "commons-io" % "2.21.0",
+      "commons-io" % "commons-io" % "2.22.0",
       "org.apache.pekko" %% "pekko-remote" % pekkoVersion % Test,
       "org.apache.pekko" %% "pekko-testkit" % pekkoVersion % Test,
       "io.aeron" % "aeron-driver" % aeronVersion % Test,
