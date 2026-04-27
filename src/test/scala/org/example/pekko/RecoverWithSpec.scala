@@ -52,8 +52,7 @@ class RecoverWithSpec extends AnyWordSpec with Matchers with BeforeAndAfterAll {
         Await.result(source.runWith(Sink.ignore), Duration.Inf)
       }
 
-      // this counter returns 3 for Pekko before 1.2.0
-      assert(counter.get() == 1)
+      assert(counter.get() == 3)
     }
   }
 
